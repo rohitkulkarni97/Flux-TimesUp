@@ -6,8 +6,8 @@
 
 [![Play on itch.io](https://img.shields.io/badge/Play-itch.io-FA5C5C?logo=itchdotio&logoColor=white)](https://roosamozoomdar.itch.io/war-flux)
 [![Gameplay video](https://img.shields.io/badge/Gameplay-video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/DkL0jM5BdnE)
-[![Unity 2022.3.38f1](https://img.shields.io/badge/Unity-2022.3.38f1-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/whats-new/2022.3.38)
-[![HDRP 14](https://img.shields.io/badge/Render%20Pipeline-HDRP%2014.0.11-1f6feb)](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/index.html)
+[![Unity 6.7 LTS](https://img.shields.io/badge/Unity-6000.7.0f1-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/whats-new/6000.7.0f1)
+[![HDRP 17.7](https://img.shields.io/badge/Render%20Pipeline-HDRP%2017.7.0-1f6feb)](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.7/manual/index.html)
 [![C#](https://img.shields.io/badge/C%23-140%20scripts-239120?logo=csharp&logoColor=white)](Assets/_Project/Scripts)
 [![Commits](https://img.shields.io/badge/commits-1%2C060-informational)](../../commits/main)
 [![No generative AI](https://img.shields.io/badge/No%20generative%20AI-used-6f42c1)](#credits)
@@ -160,13 +160,13 @@ An earlier grid-based generator (`Gameplay/PCG`) with room-and-corridor placemen
 
 | | |
 |---|---|
-| **Engine** | Unity `2022.3.38f1` (LTS) |
-| **Rendering** | High Definition Render Pipeline `14.0.11` — confirmed as the active pipeline in `GraphicsSettings`, with HDRP's volume framework handling post-processing |
-| **Input** | Unity Input System `1.7.0` — a generated `PlayerInput` action asset driving an `InputController` abstraction |
-| **Camera** | Cinemachine `2.10.1` — third-person rig follows a `cinemachineCameraTarget` driven by `PlayerAimController` |
-| **Animation** | Animation Rigging `1.2.1` — four runtime IK rigs (body, gun hand, gun aiming, melee hand) for weapon handling; blend trees for locomotion |
-| **Navigation** | Unity AI Navigation `1.1.5` — baked NavMesh, `NavMeshAgent` pathing driven by the enemy FSM |
-| **UI** | uGUI + TextMeshPro `3.0.6`, page-stack UI manager |
+| **Engine** | Unity `6000.7.0f1` (LTS) |
+| **Rendering** | High Definition Render Pipeline `17.7.0` — confirmed as the active pipeline in `GraphicsSettings`, with HDRP's volume framework handling post-processing |
+| **Input** | Unity Input System `6.7.0` — a generated `PlayerInput` action asset driving an `InputController` abstraction |
+| **Camera** | Cinemachine `6.7.0` — third-person rig follows a `cinemachineCameraTarget` driven by `PlayerAimController` |
+| **Animation** | Animation Rigging `6.7.0` — four runtime IK rigs (body, gun hand, gun aiming, melee hand) for weapon handling; blend trees for locomotion |
+| **Navigation** | Unity AI Navigation `2.0.17` — baked NavMesh, `NavMeshAgent` pathing driven by the enemy FSM |
+| **UI** | uGUI `2.7.0` with TextMeshPro, page-stack UI manager |
 | **Workflow** | Git LFS (4,074 tracked binaries), ParrelSync, `.gitattributes` tuned for Unity YAML merges, Jira, protected-branch rulesets |
 
 ---
@@ -175,7 +175,7 @@ An earlier grid-based generator (`Gameplay/PCG`) with room-and-corridor placemen
 
 **Prerequisites**
 
-- Unity **2022.3.38f1** (exact version — the project is HDRP-pinned)
+- Unity **6000.7.0f1** (exact version — the project is HDRP-pinned)
 - [Git LFS](https://git-lfs.com) installed *before* cloning
 - Disk: ~1.4 GB for the clone (289 MB of source + 1.1 GB of LFS binaries), plus several GB for Unity's generated `Library/` on first import
 
@@ -185,7 +185,7 @@ git clone https://github.com/RohitK-RIT/Flux-TimesUp.git
 cd Flux-TimesUp
 ```
 
-Open the folder in Unity Hub with 2022.3.38f1, then load a scene from `Assets/_Project/Scenes/`:
+Open the folder in Unity Hub with 6000.7.0f1, then load a scene from `Assets/_Project/Scenes/`:
 
 | Scene | What it is |
 |---|---|
