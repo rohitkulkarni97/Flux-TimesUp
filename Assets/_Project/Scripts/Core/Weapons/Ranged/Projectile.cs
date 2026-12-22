@@ -67,7 +67,7 @@ namespace _Project.Scripts.Core.Weapons.Ranged
             _rigidbody.excludeLayers = weapon.Owner.FriendlyLayer;
 
             // Set the projectile's velocity.
-            _rigidbody.velocity = transform.forward * weapon.Stats.ProjectileSpeed;
+            _rigidbody.linearVelocity = transform.forward * weapon.Stats.ProjectileSpeed;
         }
 
         private void OnCollisionEnter(Collision other)
@@ -77,7 +77,7 @@ namespace _Project.Scripts.Core.Weapons.Ranged
                 damageable.TakeDamage(_damageInfo);
 
             // Stop the projectile and deactivate the mesh.
-            _rigidbody.velocity = Vector3.zero;
+            _rigidbody.linearVelocity = Vector3.zero;
             bulletMesh.SetActive(false);
             hitEffect.gameObject.SetActive(true);
         }
