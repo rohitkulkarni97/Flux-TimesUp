@@ -167,7 +167,7 @@ An earlier grid-based generator (`Gameplay/PCG`) with room-and-corridor placemen
 | **Animation** | Animation Rigging `6.7.0` — four runtime IK rigs (body, gun hand, gun aiming, melee hand) for weapon handling; blend trees for locomotion |
 | **Navigation** | Unity AI Navigation `2.0.17` — baked NavMesh, `NavMeshAgent` pathing driven by the enemy FSM |
 | **UI** | uGUI `2.7.0` with TextMeshPro, page-stack UI manager |
-| **Workflow** | Git LFS (4,074 tracked binaries), ParrelSync, `.gitattributes` tuned for Unity YAML merges, Jira, protected-branch rulesets |
+| **Workflow** | Git LFS (289 tracked binaries, plus 693 in the private submodule), ParrelSync, `.gitattributes` tuned for Unity YAML merges, Jira, protected-branch rulesets |
 
 ---
 
@@ -178,7 +178,7 @@ An earlier grid-based generator (`Gameplay/PCG`) with room-and-corridor placemen
 - Unity **6000.7.0f1** (exact version — the project is HDRP-pinned)
 - [Git LFS](https://git-lfs.com) installed *before* cloning
 - Access to the private asset repo, for the full game (see [Third-party assets](#third-party-assets))
-- Disk: @@SIZE@@, plus several GB for Unity's generated `Library/` on first import
+- Disk: about 1.5 GB for the full clone (a 600 MB download for this repo and 125 MB for the submodule; Git LFS keeps a second copy on disk), plus several GB for Unity's generated `Library/` on first import
 
 ```bash
 git lfs install
