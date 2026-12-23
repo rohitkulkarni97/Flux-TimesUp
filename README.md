@@ -177,13 +177,18 @@ An earlier grid-based generator (`Gameplay/PCG`) with room-and-corridor placemen
 
 - Unity **6000.7.0f1** (exact version — the project is HDRP-pinned)
 - [Git LFS](https://git-lfs.com) installed *before* cloning
-- Disk: ~1.4 GB for the clone (289 MB of source + 1.1 GB of LFS binaries), plus several GB for Unity's generated `Library/` on first import
+- Access to the private asset repo, for the full game (see [Third-party assets](#third-party-assets))
+- Disk: @@SIZE@@, plus several GB for Unity's generated `Library/` on first import
 
 ```bash
 git lfs install
-git clone https://github.com/RohitK-RIT/Flux-TimesUp.git
+git clone --recurse-submodules https://github.com/rohitkulkarni97/Flux-TimesUp.git
 cd Flux-TimesUp
 ```
+
+If you already cloned without the submodule, run `git submodule update --init`.
+
+**Without access to the private repo**, clone without `--recurse-submodules`. You get all the code, scenes and project settings, which is enough to read and review the project. In Unity, the third-party models, materials, effects and UI click sounds will be missing, so most levels, characters and weapons won't appear. To see the full game, use the builds in [Play it](#play-it).
 
 Open the folder in Unity Hub with 6000.7.0f1, then load a scene from `Assets/_Project/Scenes/`:
 
@@ -231,10 +236,16 @@ Built by a cross-discipline team of graduate students at the **Rochester Institu
 
 ### Third-party assets
 
-This repository vendors licensed commercial art and VFX packages under `Assets/` — including **Synty Studios** POLYGON packs (Dungeon, Sci-Fi Worlds, War, Western) and **Hovl Studio** Magic Effects. The low-poly Synty style was a deliberate scope decision: it gave a cohesive look across four eras with no dedicated artist on the core team. These assets are covered by their own licenses, are **not** redistributable, and remain the property of their respective creators.
+The game uses licensed art, VFX and audio packs. Their licences don't allow the source files to be shared, so they are not in this repo. They live in a private repo, [`Flux-TimesUp-ThirdParty`](https://github.com/rohitkulkarni97/Flux-TimesUp-ThirdParty), mounted as a submodule at `Assets/ThirdParty`. Only people who hold a licence for the packs can be given access.
 
-Those packs are marked `linguist-vendored`, so GitHub's language bar reflects the code this team actually wrote rather than the shaders that shipped with the art.
+| Publisher | Packs |
+|---|---|
+| **Synty Studios** | POLYGON Adventure, Battle Royale, Bow & Crossbow, City, Dungeon, Dungeon Map, Knights, Pirates, Prototype, Samples, Sci-Fi Worlds, War, War Map, Western |
+| **Hovl Studio** | Magic Effects Pack |
+| **Free UI Click Sound Effects Pack** | UI click sounds |
+
+The low-poly Synty style was a deliberate scope decision: it gave a cohesive look across four eras with no dedicated artist on the core team. The packs remain the property of their creators.
 
 ## License
 
-No open-source license is granted. The source is published for portfolio and review purposes; the third-party assets above carry their own terms.
+No open-source license is granted. The source is published for portfolio and review purposes; the third-party assets above are not included and carry their own terms.
