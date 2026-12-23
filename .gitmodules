@@ -1,0 +1,4 @@
+[submodule "Assets/ThirdParty"]
+	path = Assets/ThirdParty
+	url = ../Flux-TimesUp-ThirdParty.git
+	branch = main

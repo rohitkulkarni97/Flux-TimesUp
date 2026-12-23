@@ -130,7 +130,5 @@
 *.gz lfs
 *.rar lfs
 *.tar lfs
-# --- GitHub Linguist: exclude third-party asset packs from language stats ---
-Assets/SyntyStudios/**   linguist-vendored
-"Assets/Hovl Studio/**"  linguist-vendored
+# --- GitHub Linguist: exclude generated files from language stats ---
 Assets/TutorialInfo/**   linguist-generated
